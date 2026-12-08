@@ -9,9 +9,9 @@ import os
 import sys
 
 ENTRY = (
-    "Never call a library function you have not seen in the installed docs "
-    "or source; if you cannot find it there, stop and say so instead of "
-    "inventing the call."
+    "Never call a library function you have not verified in the installed "
+    "docs or source; if you cannot find it there, stop and say so instead "
+    "of inventing the call."
 )
 
 
